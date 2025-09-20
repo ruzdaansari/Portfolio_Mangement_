@@ -1,0 +1,66 @@
+
+
+.monthly-returns {
+  margin: 20px 0;
+  font-family: "Inter", sans-serif;
+}
+
+.monthly-returns h2 {
+  margin-bottom: 12px;
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #111827;
+}
+
+.returns-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+  font-size: 0.9rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.returns-table thead {
+  background: #f3f4f6;
+  color: #374151;
+}
+
+.returns-table th,
+.returns-table td {
+  padding: 8px 12px;
+  border: 1px solid #e5e7eb;
+}
+
+.returns-table th {
+  font-weight: 600;
+}
+
+.returns-table tbody tr:nth-child(even) {
+  background: #f9fafb;
+}
+
+.returns-table tbody tr:hover {
+  background: #f1f5f9;
+}
+
+
+.year-col {
+  font-weight: 600;
+  background: #f3f4f6;
+  color: #111827;
+  text-align: left;
+}
+
+
+.positive {
+  color: #2563eb; 
+  font-weight: 700;
+}
+
+
+.negative {
+  color: #dc2626; 
+  font-weight: 700;
+}

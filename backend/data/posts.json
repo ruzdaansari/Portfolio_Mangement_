@@ -1,0 +1,77 @@
+{
+    "blogs" : [
+  {
+    "id": 1,
+    "date": "2025-09-18 10:30:00",
+    "title": "Nifty hits record as Indian markets rally",
+    "summary": "Nifty and Sensex closed at record highs after a sharp rally in banking and auto stocks; optimism remains high due to strong FII inflows and upbeat corporate earnings.",
+    "description": "Indian stock markets surged on September 18, 2025, with both the Nifty and Sensex closing at all-time highs. The rally was largely driven by robust performances in the banking and automotive sectors. Foreign Institutional Investors (FIIs) played a significant role with strong inflows, reflecting global confidence in India's growth prospects. In addition, positive surprises in quarterly earnings from several blue-chip companies lifted market sentiment. Analysts expect this momentum to continue if macroeconomic indicators remain supportive and corporate profits sustain their upward trend.",
+    "source": "Reuters"
+  },
+  {
+    "id": 2,
+    "date": "2025-09-16 15:00:00",
+    "title": "Stocks Slip Ahead of Fed Decision; Steel Dynamics Leads Gains",
+    "summary": "Markets closed slightly lower as investors awaited the Fed's rate decision. Steel Dynamics jumped 6% on strong outlook, while Microsoft announced a $30 billion UK AI investment.",
+    "description": "US stock indices ended slightly lower on September 16 as investors exercised caution before the much-awaited Federal Reserve interest rate decision. Among notable stocks, Steel Dynamics saw a significant jump of 6% after the company issued an upbeat outlook citing increased steel demand. In the tech sector, Microsoft made headlines by committing to a $30 billion investment in artificial intelligence initiatives in the UK, which drew attention despite overall tech sector caution ahead of the Fed verdict.",
+    "source": "Investopedia"
+  },
+  {
+    "id": 3,
+    "date": "2025-09-15 17:30:00",
+    "title": "Nasdaq, S&P 500 Close at Record Highs Amid US-China Talks",
+    "summary": "All major indices advanced as US-China trade talks progressed and investors anticipated this week's interest rate guidance from the Fed.",
+    "description": "On Monday, September 15, the Nasdaq and S&P 500 both closed at record highs, buoyed by renewed optimism surrounding US-China trade discussions. Investors welcomed positive signals ahead of a key Federal Reserve meeting and anticipated that improved trade relations would strengthen global economic growth. The day also saw increased buying in large-cap technology stocks and industrials, which benefited most from a potential easing of US-China tensions.",
+    "source": "Investopedia"
+  },
+  {
+    "id": 4,
+    "date": "2025-09-15 19:00:00",
+    "title": "U.S. Reaches Outline of TikTok Deal; S&P 500 Hits Record",
+    "summary": "The S&P 500 reached its 25th record high in 2025 after the US reached a framework deal on TikTok. Nvidia slipped as China began a chip industry probe.",
+    "description": "The S&P 500 marked its 25th record close this year as news broke that the United States reached an initial framework deal regarding the operations of TikTok on its soil. Markets responded positively to this progress in tech policy. However, Nvidia shares slipped after China announced a formal investigation into semiconductor imports, casting some uncertainty over the chip sector.",
+    "source": "WSJ"
+  },
+  {
+    "id": 5,
+    "date": "2025-09-09 16:00:00",
+    "title": "Global Indices Reach New Records, Apple Dips After iPhone Launch",
+    "summary": "Global stock indices hit all-time highs driven by optimism about rate cuts. Apple shares fell following the iPhone 17 reveal; copper stocks surged after an Anglo American-Teck merger.",
+    "description": "September 9 saw global stock indices set fresh record highs, fueled by continued optimism around likely central bank rate cuts in major markets. Despite the broader rally, Apple stock traded lower following the highly anticipated launch of the iPhone 17. Meanwhile, excitement over metals surged after Anglo American and Teck Resources announced a major copper mining merger, boosting related mining stocks.",
+    "source": "WSJ"
+  },
+  {
+    "id": 6,
+    "date": "2025-09-09 16:45:00",
+    "title": "Tech Stocks Propel Wall Street to New Highs",
+    "summary": "Wall Street closed at record highs amid anticipation of Fed rate cuts. Broadcom's strong earnings on AI chip demand further boosted tech optimism.",
+    "description": "Technology stocks were the primary force behind Wall Street’s rally as markets closed at new highs. Broadcom saw its shares rise sharply after reporting robust quarterly earnings, driven by surging demand for its artificial intelligence (AI) chips. Investors remained bullish on tech, anticipating further growth amid adoption of AI across industries and an accommodating interest rate environment.",
+    "source": "Yahoo Finance"
+  },
+  {
+    "id": 7,
+    "date": "2025-09-12 15:45:00",
+    "title": "Sensex Gains 355 Points, Nifty Up 108 as Markets Rally",
+    "summary": "Indian markets rallied on Thursday with Sensex climbing 355.97 points to 81,904. Nifty gained 108.50 points as market sentiment remained positive.",
+    "description": "The Indian stock exchange experienced another positive session, with the Sensex gaining 355.97 points to close at 81,904 and the Nifty surging by 108.50 points. The rally was supported by widespread buying in heavyweight sectors, notably financials and information technology, as market participants bet on continued macroeconomic stability and robust domestic consumption.",
+    "source": "The Hindu BusinessLine"
+  },
+  {
+    "id": 8,
+    "date": "2025-09-08 14:00:00",
+    "title": "S&P 500, Nasdaq Finish Positive Amid Labor Uncertainty",
+    "summary": "Major US indices ended in the green despite job market worries. Murdoch family resolved a Fox trust dispute; Dell named a new interim CFO.",
+    "description": "Despite ongoing concerns about US labor market strength, the S&P 500 and Nasdaq managed to finish in positive territory on September 8. Investors digested news of the Murdoch family resolving their Fox trust dispute, ending a long period of internal wrangling. Additionally, Dell Technologies announced a new interim chief financial officer, which reassured investors about the company’s management continuity.",
+    "source": "CNBC"
+  },
+  {
+    "id": 9,
+    "date": "2025-09-17 12:45:00",
+    "title": "Stock Market Today: Growth Stocks Continue to Climb",
+    "summary": "Growth stocks saw another upward move as tech and financials rebounded. Analysts remain cautiously optimistic about inflation and upcoming Fed actions.",
+    "description": "Growth-oriented equities continued to outperform, with technology and financials posting the biggest gains. The climb was attributed to a rebound in tech enabled by easing fears over inflation and increasing confidence that the upcoming Federal Reserve decision would favor continued economic growth. Analysts noted that although the gains were strong, overall market sentiment remains cautiously optimistic given persistent macro risks.",
+    "source": "MarketWatch"
+  }
+]
+
+}
