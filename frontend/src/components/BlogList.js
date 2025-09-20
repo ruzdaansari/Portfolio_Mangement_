@@ -27,7 +27,7 @@ export default function BlogList() {
 }
 
 export const blogLoader = async () => {
-  const response = await fetch('https://portfolio-mangement-backend.onrender.com/posts');
+  const response = await fetch('https://portfolio-mangement-backend-wydi.onrender.com/posts');
   if (!response.ok) {
     throw new Error("Could not fetch news");
   }

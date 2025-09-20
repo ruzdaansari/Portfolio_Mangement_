@@ -25,7 +25,7 @@ export default function BlogDetails() {
 }
 
 export const blogDetaisLoader = async ({ params }) => {
-  const response = await fetch(`https://portfolio-mangement-backend.onrender.com/posts/${params.id}`);
+  const response = await fetch(`https://portfolio-mangement-backend-wydi.onrender.com/posts/${params.id}`);
   if (!response.ok) {
     throw new Error("Could not fetch news details");
   }
